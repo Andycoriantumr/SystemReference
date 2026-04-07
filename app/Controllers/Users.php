@@ -6,7 +6,7 @@ use App\Models\UserModel;
 use CodeIgniter\Controller;
 use App\Models\LogModel;
 
-class Profiling extends Controller
+class Users extends Controller
 {
     public function index(){
         $model = new UserModel();
@@ -113,7 +113,7 @@ class Profiling extends Controller
     }
 
     public function edit($id){
-        $model = new UserModel();
+        $model = new studentModel();
     $user = $model->find($id); // Fetch user by ID
 
     if ($user) {
@@ -124,7 +124,7 @@ class Profiling extends Controller
 }
 
 public function delete($id){
-    $model = new UserModel();
+    $model = new studentModel();
     $logModel = new LogModel();
     $user = $model->find($id);
     if (!$user) {
@@ -144,7 +144,7 @@ public function delete($id){
 public function fetchRecords()
 {
     $request = service('request');
-    $model = new \App\Models\UserModel();
+    $model = new \App\Models\studentModel();
 
     $start = $request->getPost('start') ?? 0;
     $length = $request->getPost('length') ?? 10;

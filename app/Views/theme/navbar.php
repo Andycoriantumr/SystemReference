@@ -7,7 +7,7 @@
         </li>
 
         <li class="nav-item d-none d-sm-inline-block">
-            <a href="index3.html" class="nav-link" style="color: #fff;">
+            <a href="<?= base_url('dashboard') ?>" class="nav-link" style="color: #fff;">
                 Home
             </a>
         </li>

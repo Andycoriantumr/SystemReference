@@ -11,7 +11,7 @@ Options -Indexes
 
     # If CodeIgniter is in a subfolder, set the folder name here.
     # If it's directly inside /var/www/html, then just use /
-    RewriteBase /empower-brgy/
+    RewriteBase /Codeigniter_No_Docker-20260405T133126Z-3-001/Codeigniter_No_Docker/public/
 
     # If the requested URL is not a file or directory, redirect it to index.php
     RewriteCond %{REQUEST_FILENAME} !-f

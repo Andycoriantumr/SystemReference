@@ -7,19 +7,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BMIS | Dashboard</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+  <!-- Bootstrap 4 CSS -->
+  <link rel="stylesheet" href="<?= base_url('assets/adminlte/plugins/bootstrap/css/bootstrap.min.css') ?>">
+  <!-- FontAwesome -->
   <link rel="stylesheet" href="<?= base_url('assets/adminlte/plugins/fontawesome-free/css/all.min.css') ?>">
   <link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">
-  <link rel="stylesheet" href="<?= base_url('assets/adminlte/plugins/tempusdominus-bootstrap-4/css/tempusdominus-bootstrap-4.min.css') ?>">
-  <link rel="stylesheet" href="<?= base_url('assets/adminlte/plugins/icheck-bootstrap/icheck-bootstrap.min.css') ?>">
-  <link rel="stylesheet" href="<?= base_url('assets/adminlte/plugins/jqvmap/jqvmap.min.css') ?>">
+  <!-- AdminLTE CSS -->
   <link rel="stylesheet" href="<?= base_url('assets/adminlte/dist/css/adminlte.min.css') ?>">
-  <link rel="stylesheet" href="<?= base_url('assets/adminlte/plugins/overlayScrollbars/css/OverlayScrollbars.min.css') ?>">
-  <link rel="stylesheet" href="<?= base_url('assets/adminlte/plugins/daterangepicker/daterangepicker.css') ?>">
-  <link rel="stylesheet" href="<?= base_url('assets/adminlte/plugins/summernote/summernote-bs4.min.css') ?>">
   <!-- DataTables -->
   <link rel="stylesheet" href="<?= base_url('assets/adminlte/plugins/datatables-bs4/css/dataTables.bootstrap4.min.css') ?>">
   <link rel="stylesheet" href="<?= base_url('assets/adminlte/plugins/datatables-responsive/css/responsive.bootstrap4.min.css') ?>">
-  <link rel="stylesheet" href="<?= base_url('assets/adminlte/plugins/datatables-buttons/css/buttons.bootstrap4.min.css') ?>">
+  <!-- Toastr -->
   <link rel="stylesheet" href="<?= base_url('assets/adminlte/plugins/toastr/toastr.min.css') ?>">
 
 </head>
@@ -73,7 +71,6 @@
 <script src="<?= base_url('assets/adminlte/plugins/daterangepicker/daterangepicker.js') ?>"></script>
 <script src="<?= base_url('assets/adminlte/plugins/tempusdominus-bootstrap-4/js/tempusdominus-bootstrap-4.min.js') ?>"></script>
 <script src="<?= base_url('assets/adminlte/plugins/summernote/summernote-bs4.min.js') ?>"></script>
-<script src="<?= base_url('assets/adminlte/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js') ?>"></script>
 <script src="<?= base_url('assets/adminlte/dist/js/adminlte.js') ?>"></script>
 
 <script src="<?= base_url('assets/adminlte/dist/js/pages/dashboard.js') ?>"></script>
@@ -109,7 +106,7 @@ if(savedTheme === 'dark'){
     navbar.classList.add('navbar-dark','bg-dark');
 
     // Sidebar
-    sidebar.classList.remove('sidebar-light');
+    sidebar.classList.remove('sidebar-light-warning');
     sidebar.classList.add('sidebar-dark-primary');
 
     // Brand link
@@ -122,7 +119,7 @@ if(savedTheme === 'dark'){
     navbar.classList.add('navbar-warning');
 
     sidebar.classList.remove('sidebar-dark-primary');
-    sidebar.classList.add('sidebar-light');
+    sidebar.classList.add('sidebar-light-warning');
 
     brandLink.classList.remove('bg-dark');
     brandLink.classList.add('bg-warning');
@@ -144,7 +141,7 @@ themeToggle.addEventListener('click', function(e){
 
         // Sidebar
         sidebar.classList.remove('sidebar-dark-primary');
-        sidebar.classList.add('sidebar-light');
+        sidebar.classList.add('sidebar-light-warning');
 
         // Brand link
         brandLink.classList.remove('bg-dark');
@@ -161,7 +158,7 @@ themeToggle.addEventListener('click', function(e){
         navbar.classList.add('navbar-dark','bg-dark');
 
         // Sidebar
-        sidebar.classList.remove('sidebar-light');
+        sidebar.classList.remove('sidebar-light-warning');
         sidebar.classList.add('sidebar-dark-primary');
 
         // Brand link
